@@ -1,47 +1,87 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="riadhakuma" width="100%" />
+
+<img src="./assets/banner.png" width="100%" alt="Riadh — RIADHAKUMA Itachi Banner" />
+
+<br />
+
+<a href="https://github.com/riadhakuma">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=680&lines=Building+serverless+edge+services+on+Cloudflare+Workers;Automating+workflows+with+n8n%2C+Gemini+Vision+%26+Odoo+ERP;Shipping+full-stack+web+%26+offline-first+desktop+applications" alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=riadhakuma&label=Profile%20Views&color=dc2626&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/riadhakuma?tab=followers">
+    <img src="https://img.shields.io/github/followers/riadhakuma?label=Followers&style=for-the-badge&color=161b22&logo=github" alt="GitHub Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Opportunities-dc2626?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Opportunities" />
+</p>
+
 </div>
 
-<br/>
+---
 
-### Riadh (`@riadhakuma`)
+## About Me
 
-CS student (**L3 ISIL @ USTHB**). I build serverless edge services, AI workflow automations, and full-stack apps.
+- **Software Engineering Student** (**L3 ISIL @ USTHB**) focused on full-stack development, serverless edge architectures, and practical AI automation.
+- **Edge & Serverless:** Built [`cf-edge-shortlink`](https://github.com/riadhakuma/cf-edge-shortlink), an ultra-low-latency URL shortener running globally on **Cloudflare Workers (Hono)** and **Cloudflare KV**.
+- **AI & Workflow Automation:** Engineered [`n8n-odoo-telegram-automation`](https://github.com/riadhakuma/n8n-odoo-telegram-automation), an automated purchase invoice OCR & ERP ingestion pipeline connecting **Telegram**, **Google Gemini Vision**, **n8n**, and **Odoo** via **Docker**.
+- **Full-Stack & Desktop Products:** Ship end-to-end applications across **Python (FastAPI, PyWebView)**, **TypeScript / Node.js**, **Java**, and **SQLite** — from offline-first medical clinic SaaS to trading analytics platforms.
 
 ---
 
-### Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**cf-edge-shortlink**](https://github.com/riadhakuma/cf-edge-shortlink) | Serverless URL shortener on the edge | `TypeScript` `Cloudflare Workers` `Hono` `KV` |
-| [**n8n-odoo-telegram-automation**](https://github.com/riadhakuma/n8n-odoo-telegram-automation) | Invoice OCR & Odoo ERP automation via Telegram | `n8n` `Gemini` `Odoo` `Docker` |
-| [**clinic-saas-desktop**](https://github.com/riadhakuma/clinic-saas-desktop) | Offline-first desktop app for medical clinics | `Python` `FastAPI` `SQLite` `PyWebView` |
-| [**trading-journal**](https://github.com/riadhakuma/trading-journal) | Trading journal & P&L analytics dashboard | `Node.js` `Express` `Chart.js` |
-| [**cinema-booking-gl2**](https://github.com/riadhakuma/cinema-booking-gl2) | Cinema seat reservation system (OOP / UML) | `Java` `UML` |
-| [**trackpulse-habit-tracker**](https://github.com/riadhakuma/trackpulse-habit-tracker) | Habit tracking web app | `JavaScript` `HTML` `CSS` |
-
----
-
-### Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=777BB4)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=sqlite&logoColor=94A3B8)
-
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-0D1117?style=flat-square&logo=cloudflareworkers&logoColor=F38020)
-![Hono](https://img.shields.io/badge/Hono-0D1117?style=flat-square&logo=hono&logoColor=E36002)
-![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933)
-![n8n](https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=FF6D5A)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-
----
+## Tech Stack
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=riadhakuma&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=21262D&title_color=E6EDF3&icon_color=DC2626&text_color=8B949E&border_radius=8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=riadhakuma&layout=compact&bg_color=0D1117&border_color=21262D&title_color=E6EDF3&text_color=8B949E&border_radius=8" alt="Top Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,php,html,css,cloudflare,fastapi,nodejs,express,sqlite,docker,git&perline=7&theme=dark" alt="Tech Stack Icons" />
 </div>
+
+<br />
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript, JavaScript, Python, Java, PHP, SQL, HTML5, CSS3 |
+| **Backend & Edge** | Cloudflare Workers, Hono, Cloudflare KV, FastAPI, Node.js, Express, REST APIs |
+| **AI & Automation** | n8n, Google Gemini Vision, Odoo ERP, Telegram Bots |
+| **Data & Tooling** | SQLite, Docker, Docker Compose, Git, GitHub, UML |
+
+---
+
+## Featured Projects
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[cf-edge-shortlink](https://github.com/riadhakuma/cf-edge-shortlink)** | TypeScript, Cloudflare Workers, Hono, Cloudflare KV | Globally distributed serverless URL shortener running on V8 isolates across Cloudflare's edge network with sub-millisecond KV lookups. |
+| **[n8n-odoo-telegram-automation](https://github.com/riadhakuma/n8n-odoo-telegram-automation)** | n8n, Google Gemini Vision, Odoo ERP, Telegram, Docker | End-to-end invoice digitization pipeline: sends photos/PDFs via Telegram, extracts structured fields with Gemini Vision OCR, and registers purchase bills directly in Odoo. |
+| **[clinic-saas-desktop](https://github.com/riadhakuma/clinic-saas-desktop)** | Python, FastAPI, SQLite, PyWebView, HTML/CSS/JS | Offline-first desktop SaaS for medical clinics featuring appointment scheduling, digital patient medical cards, doctor portal, CSV export, and automated French/Arabic WhatsApp notifications. |
+| **[trading-journal](https://github.com/riadhakuma/trading-journal)** | Node.js, Express, Chart.js, HTML5, CSS3 | Full-stack Trading Journal & Edge Analytics dashboard with realized P&L tracking, win rate, profit factor, equity curve, monthly P&L heatmap, and psychology analytics. |
+| **[cinema-booking-gl2](https://github.com/riadhakuma/cinema-booking-gl2)** | Java, UML | Cinema seat reservation system designed with clean OOP architecture, software engineering design principles, and full UML documentation (GL2 — L3 ISIL). |
+| **[trackpulse-habit-tracker](https://github.com/riadhakuma/trackpulse-habit-tracker)** | JavaScript, HTML5, CSS3 | Clean habit-tracking web application built for daily consistency and personal productivity monitoring. |
+
+<details>
+<summary><b>Earlier Foundations &amp; Learning Journey</b> (click to expand)</summary>
+
+| Repository | Focus |
+| :--- | :--- |
+| **[projet](https://github.com/riadhakuma/projet)** | Early PHP web development project exploring server-side rendering and backend fundamentals. |
+| **[intro-web-](https://github.com/riadhakuma/intro-web-)** | Core web foundations in HTML and CSS structure, layout, and styling. |
+
+</details>
+
+---
+
+## GitHub Stats & Streak
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api?username=riadhakuma&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=cbd5e1" alt="Riadh GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=riadhakuma&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=cbd5e1" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=riadhakuma&theme=tokyonight&hide_border=true&background=0d1117&ring=dc2626&fire=ef4444&currStreakLabel=ef4444" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riadhakuma&theme=github_dark" alt="GitHub Profile Summary" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,45:7f1d1d,100:0d1117&height=100&section=footer" width="100%" alt="Footer" />
