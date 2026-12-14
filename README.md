@@ -6,7 +6,7 @@
 
 ### Riadh (`@riadhakuma`)
 
-CS student (**L3 ISIL @ USTHB**) running **Fedora Linux**. I build serverless edge services, AI workflow automations, and full-stack apps.
+CS student (**L3 ISIL @ USTHB**). I build serverless edge services, AI workflow automations, and full-stack apps.
 
 ---
 
@@ -38,7 +38,6 @@ CS student (**L3 ISIL @ USTHB**) running **Fedora Linux**. I build serverless ed
 ![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933)
 ![n8n](https://img.shields.io/badge/n8n-0D1117?style=flat-square&logo=n8n&logoColor=FF6D5A)
 ![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED)
-![Fedora](https://img.shields.io/badge/Fedora-0D1117?style=flat-square&logo=fedora&logoColor=51A2DA)
 
 ---
 
