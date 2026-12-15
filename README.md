@@ -67,21 +67,4 @@
 
 </details>
 
----
-
-## GitHub Stats & Streak
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api?username=riadhakuma&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=cbd5e1" alt="Riadh GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=riadhakuma&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=cbd5e1" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=riadhakuma&theme=tokyonight&hide_border=true&background=0d1117&ring=dc2626&fire=ef4444&currStreakLabel=ef4444" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riadhakuma&theme=github_dark" alt="GitHub Profile Summary" />
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:dc2626,45:7f1d1d,100:0d1117&height=100&section=footer" width="100%" alt="Footer" />
